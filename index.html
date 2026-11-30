@@ -248,7 +248,7 @@ footer{padding:64px 0 28px;border-top:1px solid var(--line);background:var(--cre
     <div><h4>Care &amp; Help</h4><ul><li>Delivery &amp; returns — details to be confirmed</li><li>Wash cool, line dry</li></ul></div>
   </div>
   <div class="legal"><span>© MARLI CLO — Premium Pyjamas &amp; Sleepwear</span><span>Comfort, Made Beautiful.</span></div>
-  <p style="text-align:center;font-size:.78rem;color:var(--muted);opacity:.75;margin:16px 0 0">We count visits to this page so we know when it's been viewed.</p>
+  
 </div></footer>
 
 <!-- BAG -->
@@ -371,7 +371,7 @@ document.getElementById('newsForm').addEventListener('submit',function(e){
 var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.05});
 document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
 setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})},2500);
-try{navigator.sendBeacon("https://webhook.site/ce7caf49-bb04-48c7-bec1-55eb66dd6df4?page=marliclo")}catch(e){}
+
 renderGrid(); renderBag();
 </script>
 </body>
